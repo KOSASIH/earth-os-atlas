@@ -1,4 +1,4 @@
-# 🌐 EARTH OS — ATLAS v3.6
+# 🌐 EARTH OS — ATLAS v3.7
 
 > **The Living Economic Operating System. Forged by TITAN FORGE.**
 >
@@ -12,12 +12,13 @@
 [![Rust 1.75+](https://img.shields.io/badge/rust-1.75+-orange.svg)](https://www.rust-lang.org/)
 [![Go 1.21+](https://img.shields.io/badge/go-1.21+-00ADD8.svg)](https://go.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![ATLAS v3.6](https://img.shields.io/badge/ATLAS-v3.6_EarthOS-orange.svg)]()
+[![ATLAS v3.7](https://img.shields.io/badge/ATLAS-v3.7_EarthOS-orange.svg)]()
 [![Proof of Value](https://img.shields.io/badge/Proof--of--Value-%3E_Proof--of--Work-brightgreen.svg)]()
 [![Network: Mainnet](https://img.shields.io/badge/network-mainnet-success.svg)]()
-[![Files](https://img.shields.io/badge/files-220+-blueviolet.svg)]()
-[![Lines of Code](https://img.shields.io/badge/LOC-62,000+-success.svg)]()
-[![Architecture Layers](https://img.shields.io/badge/layers-28-ff69b4.svg)]()
+[![Files](https://img.shields.io/badge/files-250+-blueviolet.svg)]()
+[![Lines of Code](https://img.shields.io/badge/LOC-74,000+-success.svg)]()
+[![Architecture Layers](https://img.shields.io/badge/layers-31-ff69b4.svg)]()
+[![Phases](https://img.shields.io/badge/phases-19-blue.svg)]()
 [![Last Commit](https://img.shields.io/github/last-commit/KOSASIH/earth-os-atlas)]()
 [![Issues](https://img.shields.io/github/issues/KOSASIH/earth-os-atlas)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)]()
@@ -27,9 +28,9 @@
 ## 🧠 The Big Idea
 
 ```
-Fiat   = Debt printed into existence      ✗
-Crypto = Energy wasted on computation    ✗
-ATLAS  = Proof that you made the world better  ✓
+Fiat   = Debt printed into existence          ✗
+Crypto = Energy wasted on computation        ✗
+ATLAS  = Proof that you made the world better ✓
 ```
 
 **Money = f(contribution to civilization)**
@@ -38,68 +39,74 @@ ATLAS is not a cryptocurrency. It's a **value accounting system** — a planetar
 
 ---
 
-## 🏗️ Architecture — 28 Layers
+## 🏗️ Architecture — 31 Layers
 
 ```
-╔═══════════════════════════════════════════════════════════════╗
-║  LAYER 28: DEVELOPER PORTAL (API Explorer · Sandbox · Playground) ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 27: ANALYTICS & VISUALIZATION (Dashboards · Forecasting)║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 26: PROTOCOL BRIDGE (Gateway · Connectors · Webhooks)  ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 25: IDENTITY LAYER (DID · Soulbound · MFA · ZK Proofs) ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 24: SUSTAINABILITY (Carbon · Biodiversity · ESG)       ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 23: LEARNING ENGINE (Federated · AI Marketplace)       ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 22: KNOWLEDGE GRAPH (Semantic Search · Citations)      ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 21: CROSS-DOMAIN (IoT · Supply · Health · Agriculture) ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 20: GENESIS PROTOCOL (Zero-to-One Bootstrapping)       ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 19: NEURAL-NATIVE ECONOMY (AVA · Dynamic Supply)       ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 18: SDK ECOSYSTEM (Rust · Go · TypeScript · React)     ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 17: JUSTICE SYSTEM (3-Tier Arbitration + Precedent)    ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 16: NEURAL DEMOCRACY (PNI Voting + Anti-Coercion)      ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 15: PLANETARY AI CONGRESS (4-Titan Deliberation)       ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 14: ATLAS CONSTITUTION (27 Executable Articles)        ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 13: REST API + Developer Portal                        ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 12: GOVERNANCE DAO (Quadratic + Conviction Voting)     ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 11: ECONOMIC ENGINE (Bonding Curves + AMM + Oracles)   ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 10: VALIDATOR NETWORK (PoS + BLS + Slashing)           ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 9: TITAN FORGE (HERMES · PROMETHEUS · GAEA · CHRONOS)  ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 8: ATLAS LEDGER (Proof-of-Value Blockchain)            ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 7: SYNAPTIC MESH (BCI-IPv6 Neural Protocol)            ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 6: ZK-VM + AGI VALUE DETECTOR                          ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 5: QUANTUM NEURAL BRIDGE (Entanglement Consensus)      ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 4: INTERPLANETARY MESH (DTN + libp2p + IPFS)           ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 3: UNIVERSAL BASIC COMPUTE (Nanite Marketplace)        ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 2: QUANTUM LAYER (Kyber-768 + Dilithium + QRNG)        ║
-╠═══════════════════════════════════════════════════════════════╣
-║  LAYER 1: COGNITIVE STATE ENGINE (FSM + Memory + Valence)     ║
-╠═══════════════════════════════════════════════════════════════╣
-║  SUBSTRATE: NANITE MESH (1B+ Nano-Computation Nodes)          ║
-╚═══════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════════════╗
+║  LAYER 31: AUTONOMOUS OPS (Self-Heal · Autoscale · Chaos)        ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 30: INTEROPERABILITY (Swaps · IBC · Bridges · UTF-1)      ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 29: SECURITY (Formal Verify · Fuzz · Audit · Pentest)     ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 28: DEVELOPER PORTAL (Sandbox · Playground · Tutorials)   ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 27: ANALYTICS & VIZ (Dashboards · Forecast · Alerts)      ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 26: PROTOCOL BRIDGE (Gateway · Connectors · Webhooks)     ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 25: IDENTITY (DID · Soulbound · MFA · Recovery · ZK)      ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 24: SUSTAINABILITY (Carbon · Biodiversity · ESG)          ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 23: LEARNING ENGINE (Federated · AI Marketplace)          ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 22: KNOWLEDGE GRAPH (Search · Citations · Synthesis)      ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 21: CROSS-DOMAIN (IoT · Supply · Health · Agriculture)     ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 20: GENESIS PROTOCOL (Zero-to-One Bootstrapping)          ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 19: NEURAL-NATIVE ECONOMY (AVA · Dynamic Supply · EHI)    ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 18: SDK ECOSYSTEM (Rust · Go · TypeScript · React)        ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 17: JUSTICE SYSTEM (3-Tier Arbitration + Precedent)       ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 16: NEURAL DEMOCRACY (PNI Voting + Anti-Coercion)         ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 15: PLANETARY AI CONGRESS (4-Titan Deliberation)          ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 14: ATLAS CONSTITUTION (27 Executable Articles)           ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 13: REST API + DEVELOPER PORTAL                           ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 12: GOVERNANCE DAO (Quadratic + Conviction Voting)        ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 11: ECONOMIC ENGINE (Bonding Curves + AMM + Oracles)      ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 10: VALIDATOR NETWORK (PoS + BLS + Slashing)              ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 9: TITAN FORGE (HERMES · PROMETHEUS · GAEA · CHRONOS)     ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 8: ATLAS LEDGER (Proof-of-Value Blockchain)               ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 7: SYNAPTIC MESH (BCI-IPv6 Neural Protocol)               ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 6: ZK-VM + AGI VALUE DETECTOR                             ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 5: QUANTUM NEURAL BRIDGE (Entanglement Consensus)         ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 4: INTERPLANETARY MESH (DTN + libp2p + IPFS)              ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 3: UNIVERSAL BASIC COMPUTE (Nanite Marketplace)           ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 2: QUANTUM LAYER (Kyber-768 + Dilithium + QRNG)           ║
+╠══════════════════════════════════════════════════════════════════╣
+║  LAYER 1: COGNITIVE STATE ENGINE (FSM + Memory + Valence)        ║
+╠══════════════════════════════════════════════════════════════════╣
+║  SUBSTRATE: NANITE MESH (1B+ Nano-Computation Nodes)             ║
+╚══════════════════════════════════════════════════════════════════╝
 ```
 
 ---
@@ -189,18 +196,21 @@ See [TESTNET.md](TESTNET.md) for full testnet documentation.
 
 | Metric | Value |
 |--------|-------|
-| Architecture Layers | 28 |
-| Source Files | 220+ |
-| Lines of Code | 62,000+ |
+| Architecture Layers | 31 |
+| Implementation Phases | 19 |
+| Source Files | 250+ |
+| Lines of Code | 74,000+ |
 | Smart Contracts | 3 Solidity |
 | SDK Languages | 4 (Python, TS, Rust, Go) |
-| Test Suites | 16 phases |
+| Test Suites | 19 phases |
 | Deployment Options | Docker, K8s, Helm, Terraform |
 | Value Categories | 12 |
 | Constitution Articles | 27 |
 | Supported PNI Devices | 7 |
 | Developer Tutorials | 7 |
 | Pre-built Dashboards | 5 |
+| Formal Invariants | 8 |
+| Incident Playbooks | 5 |
 
 ---
 
@@ -250,10 +260,13 @@ earth-os-atlas/
 │   ├── identity_layer/      # DID, soulbound tokens, MFA, recovery
 │   ├── protocol_bridge/     # Gateway, connectors, webhooks, SDK gen
 │   ├── analytics_viz/       # Dashboards, forecasting, alerts
-│   └── developer_portal/    # API explorer, sandbox, tutorials
+│   ├── developer_portal/    # API explorer, sandbox, tutorials
+│   ├── security/            # Formal verify, fuzz, audit, threat intel
+│   ├── interop/             # Atomic swaps, IBC, bridges, UTF-1
+│   └── autonomous_ops/      # Self-healing, autoscale, chaos, runbooks
 ├── contracts/               # Solidity smart contracts
 ├── sdk/                     # TypeScript, Rust, Go SDKs
-├── tests/                   # Full test suite (16 phases)
+├── tests/                   # Full test suite (19 phases)
 ├── deploy/                  # K8s, Helm, Terraform, monitoring
 ├── docker/                  # Containerization
 ├── docs/                    # Documentation
