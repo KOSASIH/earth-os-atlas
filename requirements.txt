@@ -1,0 +1,2 @@
+# ATLAS Vercel deployment — Python functions use stdlib only.
+# Intentionally empty so Vercel skips dependency resolution.
